@@ -8,14 +8,14 @@
   "type": "module",
   "exports": {
     ".": {
+      "types": "./dist/types/index.d.ts",
       "import": "./dist/react-strp-counter.esm.js",
-      "require": "./dist/react-strp-counter.js",
-      "types": "./dist/types/index.d.ts"
+      "require": "./dist/react-strp-counter.cjs"
     },
     "./css": "./dist/css/index.js",
     "./styles.css": "./dist/css/styles.css"
   },
-  "main": "dist/react-strp-counter.js",
+  "main": "dist/react-strp-counter.cjs",
   "module": "dist/react-strp-counter.esm.js",
   "types": "dist/types/index.d.ts",
   "files": [
