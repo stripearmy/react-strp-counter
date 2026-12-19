@@ -10,7 +10,7 @@ export default {
     input: 'src/index.ts',
     output: [
         {
-            file: 'dist/react-strp-counter.js',
+            file: 'dist/react-strp-counter.cjs',
             format: 'cjs',
             exports: 'named',
             sourcemap: false

@@ -22,3 +22,6 @@ dist-ssr
 *.sln
 *.sw?
 *.js
+# keep the CSS entry that the "./css" export points to
+!src/css/index.js
+*.cjs

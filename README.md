@@ -16,23 +16,28 @@ _LIGHT Package Size:_
 
 ## ✨ Features
 
-- ⚡ Zero re-renders — DOM is fully static after mount
+- ⚡ Memoized, no DOM re-creation — existing digit elements are reused and only changed digits are touched
 - 🔁 2 modes:
     - **Static**: Only changed digits animate
     - **Rolling**: Seamless jackpot-style rolling using duplicated digit strings
-- 🧩 Accepts numbers or formatted strings
+- 🧩 Accepts numbers or formatted strings (`"1,234,567.89"`, `"1.234.567,89"`, `"$1,234"`)
 - 🏷 Optional unit label with positioning
 - 🧠 Ripple-style animation with dynamic delay per digit
+- 🦻 `aria-label` with the formatted value (and string unit label)
+- 🖥 SSR-friendly — server markup already shows the correct digits
 
 ---
 
 ## How It Works
 
-This component avoids React re-renders by offloading all animation logic to CSS variables and direct DOM manipulation.
-Every digit is pre-rendered via CSS content (:before) and animated with transform.
+The component is memoized, and all animation is driven by CSS variables written directly to the DOM.
+Every digit is pre-rendered via CSS content (:before) and animated with transform. A value change causes one cheap
+React render; digit elements are keyed from the right, so they are never re-created, even when the number grows a
+digit on the left.
 
-In rolling mode, digits animate smoothly from their current index to index + 10 (which wraps visually), and snap back
-after the transition ends.
+In rolling mode, changed digits animate smoothly from their current index to index + 10 (which wraps visually), and
+snap back when the transition ends (`transitionend`). If a new value arrives mid-roll, the digit continues forward from
+where it currently is on screen.
 
 ---
 
@@ -78,11 +83,11 @@ import 'react-strp-counter/css';
 
 | Prop                | Type                        | Required | Default                                 | Description                                                                                                                                                                                          |
 |---------------------|-----------------------------|----------|-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `value`             | `number \| string`          | ✅        | —                                       | The numeric value or formatted string to render                                                                                                                                                      |
+| `value`             | `number \| string`          | ✅        | —                                       | The numeric value or formatted string to render. Plain numeric strings (e.g. `amount.toFixed(2)`) always use `.` as the decimal point. In pre-formatted strings, grouping characters are ignored; the decimal point is `.` or your `decimalSeparator`, whichever appears once and last. `NaN`/`Infinity` render as `0` |
 | `fontSize`          | `string`                    | ❌        | `"28px"`                                | Font size (used as `--strp_fontsize` CSS variable)                                                                                                                                                   |
 | `minLength`         | `number`                    | ❌        | —                                       | Pad with zeroes on the left to reach minimum character length, used to avoid layout shifts when your number has to add a digit from the left side, optional, but I highly suggest to always use this |
 | `rollingMode`       | `boolean`                   | ❌        | `false`                                 | If true, enables jackpot-style rolling animation                                                                                                                                                     |
-| `stepDuration`      | `number`                    | ❌        | 0.05                                    | Optional, used with <b>rollingMode</b>, Per-digit step duration (in **seconds**) used for timing delays                                                                                              |
+| `stepDuration`      | `number`                    | ❌        | 0.05                                    | Optional, used with <b>rollingMode</b>. Roll duration is `stepDuration * 10` seconds; each digit to the left waits `stepDuration` seconds longer (ripple)                                            |
 | `delimiter`         | `string \| false`           | ❌        | `false`                                 | Thousands delimiter (e.g. ",", " ")                                                                                                                                                                  |
 | `decimalSeparator`  | `string \| false`           | ❌        | `false`                                 | Decimal point (e.g. "."), always add 2 decimals if you use this                                                                                                                                      |
 | `unitLabel`         | `string \| React.ReactNode` | ❌        | —                                       | Optional unit (e.g. "$", "kg", "`<div />`", "`<svg />`" etc.)                                                                                                                                        |
@@ -147,9 +152,10 @@ force it to be rendered as RTL
 
 ### 2. Rolling Mode (rollingMode: true)
 
-- Digits roll upward through a sequence of 10 values to reach the next digit.
+- The leftmost changed digit moves straight to its new value (like an odometer: `1299 → 1300` moves the `2` one step).
+- Every changed digit to its right rolls upward through a full cycle to reach its new value.
 - Designed to mimic a jackpot / slot machine animation.
-- Digits on the right change first; left digits delay proportionally.
+- Digits on the right change first; left digits delay proportionally (`stepDuration` per digit).
 - After rolling, digits snap back to correct value without transition (visually seamless).
 - Ideal for flashy counters, jackpots, or game-like UIs.
 
@@ -167,8 +173,10 @@ If a digit doesn’t change, it doesn't animate.
 
 ## Performance
 
-This package is designed to animate without triggering any React re-renders or layout thrashing. No animations are
-handled via JavaScript after setup. All transitions are GPU-accelerated and run purely via CSS variables.
+This package is designed to animate without layout thrashing. The component is memoized, so unrelated parent
+re-renders are skipped, and a value change only writes CSS variables on the digits that changed. No layout is forced
+during a normal update (one batched read only when a roll is interrupted by a new value). No animations are handled
+via JavaScript; all transitions are GPU-accelerated and run purely via CSS variables.
 
 ---
 

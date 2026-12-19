@@ -12,5 +12,5 @@ export interface STRPCounterProps {
     stepDuration?: number;
     easing?: string | false;
 }
-declare const STRPCounter: React.FC<STRPCounterProps>;
+declare const STRPCounter: React.NamedExoticComponent<STRPCounterProps>;
 export default STRPCounter;
