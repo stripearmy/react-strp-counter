@@ -2,7 +2,7 @@
   "name": "react-strp-counter",
   "author": "Arsen Mkrtchyan (stripearmy)",
   "private": false,
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "A lightweight counter that relies on CSS to rearrange numbers and doesn't rerender Elements",
   "repository": "https://github.com/stripearmy/react-strp-counter.git",
   "type": "module",
