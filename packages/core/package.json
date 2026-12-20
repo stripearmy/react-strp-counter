@@ -1,0 +1,54 @@
+{
+  "name": "strp-counter",
+  "author": "Arsen Mkrtchyan (stripearmy)",
+  "version": "1.0.0",
+  "description": "A lightweight, framework-free animated number counter that relies on CSS to move digits",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stripearmy/react-strp-counter.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "sideEffects": [
+    "*.css",
+    "./dist/css/index.js"
+  ],
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/strp-counter.esm.js"
+      },
+      "require": {
+        "types": "./dist/types/index.d.cts",
+        "default": "./dist/strp-counter.cjs"
+      }
+    },
+    "./css": "./dist/css/index.js",
+    "./styles.css": "./dist/css/styles.css"
+  },
+  "main": "dist/strp-counter.cjs",
+  "module": "dist/strp-counter.esm.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "rollup -c && node scripts/build-css.mjs",
+    "prepublishOnly": "cd ../.. && npm run build"
+  },
+  "keywords": [
+    "counter",
+    "vanilla",
+    "javascript",
+    "number animation",
+    "counter animation",
+    "digit animation",
+    "odometer",
+    "css odometer",
+    "flip counter",
+    "jackpot counter"
+  ],
+  "license": "MIT"
+}

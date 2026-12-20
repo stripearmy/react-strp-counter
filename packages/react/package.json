@@ -1,0 +1,69 @@
+{
+  "name": "react-strp-counter",
+  "author": "Arsen Mkrtchyan (stripearmy)",
+  "private": false,
+  "version": "1.3.0",
+  "description": "A lightweight counter that relies on CSS to rearrange numbers and doesn't rerender Elements",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stripearmy/react-strp-counter.git",
+    "directory": "packages/react"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/react-strp-counter.esm.js",
+      "require": "./dist/react-strp-counter.cjs"
+    },
+    "./css": "./dist/css/index.js",
+    "./styles.css": "./dist/css/styles.css"
+  },
+  "main": "dist/react-strp-counter.cjs",
+  "module": "dist/react-strp-counter.esm.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "rollup -c",
+    "prepublishOnly": "cd ../.. && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.28",
+    "@types/react-dom": "^18.0.11",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "strp-counter": "1.0.0"
+  },
+  "keywords": [
+    "react",
+    "counter",
+    "digit",
+    "number",
+    "css counter",
+    "number counter",
+    "number animation",
+    "counter animation",
+    "digit animation",
+    "casino counter",
+    "casino digits",
+    "casino numbers",
+    "jackpot counter",
+    "jackpot numbers",
+    "jackpot digits",
+    "flip",
+    "flip counter",
+    "flip numbers",
+    "flip digits",
+    "odometer",
+    "css odometer",
+    "react odomteter"
+  ],
+  "license": "MIT"
+}
