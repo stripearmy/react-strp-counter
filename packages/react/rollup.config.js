@@ -1,11 +1,11 @@
-import path from 'path';
 import commonjs from '@rollup/plugin-commonjs';
 import resolve from '@rollup/plugin-node-resolve';
 import typescript from '@rollup/plugin-typescript';
-import postcss from 'rollup-plugin-postcss';
 import terser from '@rollup/plugin-terser';
 import copy from 'rollup-plugin-copy';
 
+// The core (strp-counter) is bundled in, so this package has no runtime dependencies besides React.
+// Build packages/core first (npm run build at the repo root does).
 export default {
     input: 'src/index.ts',
     output: [
@@ -31,16 +31,10 @@ export default {
             declaration: true,
             declarationDir: 'dist/types'
         }),
-        postcss({
-            extract: path.resolve('dist/css/styles.css'),
-            minimize: true
-        }),
         copy({
             targets: [
-                {
-                    src: 'src/css/index.js',
-                    dest: 'dist/css'
-                }
+                {src: 'src/css/index.js', dest: 'dist/css'},
+                {src: '../core/dist/css/styles.css', dest: 'dist/css'}
             ]
         }),
         terser()

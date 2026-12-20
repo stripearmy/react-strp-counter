@@ -1,0 +1,49 @@
+{
+  "name": "ngx-strp-counter",
+  "author": "Arsen Mkrtchyan (stripearmy)",
+  "version": "1.0.0",
+  "description": "Angular animated number counter that relies on CSS to move digits",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stripearmy/react-strp-counter.git",
+    "directory": "packages/angular"
+  },
+  "scripts": {
+    "sync-styles": "node scripts/sync-styles.mjs",
+    "build": "npm run sync-styles && ng-packagr -p ng-package.json -c tsconfig.lib.json",
+    "prepublishOnly": "echo \"Publish from packages/angular/dist (npm publish ./dist)\" && exit 1"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0",
+    "@angular/core": ">=17.0.0"
+  },
+  "dependencies": {
+    "strp-counter": "^1.0.0",
+    "tslib": "^2.6.2"
+  },
+  "devDependencies": {
+    "@angular/animations": "~17.3.12",
+    "@angular/common": "~17.3.12",
+    "@angular/compiler": "~17.3.12",
+    "@angular/compiler-cli": "~17.3.12",
+    "@angular/core": "~17.3.12",
+    "@angular/platform-browser": "~17.3.12",
+    "@angular/platform-browser-dynamic": "~17.3.12",
+    "@angular/platform-server": "~17.3.12",
+    "ng-packagr": "~17.3.0",
+    "rxjs": "~7.8.1",
+    "zone.js": "~0.14.10"
+  },
+  "keywords": [
+    "angular",
+    "counter",
+    "number animation",
+    "counter animation",
+    "digit animation",
+    "odometer",
+    "css odometer",
+    "flip counter",
+    "jackpot counter"
+  ],
+  "license": "MIT"
+}

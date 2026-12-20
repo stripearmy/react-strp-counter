@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>strp-counter: vanilla JS example</title>
+    <!-- Build first: npm run build (at the repo root), then serve the repo root, e.g. npx serve . -->
+    <link rel="stylesheet" href="../packages/core/dist/css/styles.css"/>
+    <style>
+        body { font-family: system-ui, sans-serif; padding: 32px; display: grid; gap: 24px; }
+        :root { --strp_fontfamily: 'Menlo', 'Consolas', monospace; }
+        h2 { font-size: 14px; margin: 0 0 8px; font-weight: 600; color: #555; }
+    </style>
+</head>
+<body>
+<section><h2>Default mode</h2><div id="default"></div></section>
+<section><h2>Rolling mode</h2><div id="rolling"></div></section>
+<section><h2>Pre-formatted string, unit label on the right</h2><div id="string"></div></section>
+<div><button id="next">New values</button> <button id="toggle">Toggle rolling mode on the first counter</button></div>
+
+<script type="module">
+    import {STRPCounter} from '../packages/core/dist/strp-counter.esm.js';
+
+    const a = new STRPCounter(document.getElementById('default'), {value: 999, delimiter: ',', fontSize: '48px'});
+    const b = new STRPCounter(document.getElementById('rolling'), {
+        value: 1299.5, delimiter: ',', decimalSeparator: '.', rollingMode: true, unitLabel: '$', fontSize: '48px',
+    });
+    const c = new STRPCounter(document.getElementById('string'), {
+        value: '1.234.567,89', delimiter: '.', decimalSeparator: ',', unitLabel: 'EUR', unitLabelPosition: 'right',
+    });
+
+    const rand = (max) => Math.round(Math.random() * max * 100) / 100;
+    document.getElementById('next').onclick = () => {
+        a.update(Math.round(rand(100000)));
+        b.update(rand(1000000));
+        c.update(rand(10000000).toLocaleString('de-DE', {minimumFractionDigits: 2}));
+    };
+    document.getElementById('toggle').onclick = () => a.setOptions({rollingMode: !a.getOptions().rollingMode});
+    window.counters = {a, b, c};
+</script>
+</body>
+</html>

@@ -23,5 +23,11 @@ dist-ssr
 *.sw?
 *.js
 # keep the CSS entry that the "./css" export points to
-!src/css/index.js
+!packages/*/src/css/index.js
+!**/rollup.config.js
+!vitest.config.js
+!scripts/*.mjs
 *.cjs
+
+# build output (published to npm, not committed)
+dist
