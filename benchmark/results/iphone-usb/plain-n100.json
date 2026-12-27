@@ -1,0 +1,422 @@
+{
+ "n": 100,
+ "updates": 5,
+ "label": "plain-n100",
+ "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+ "results": [
+  {
+   "id": "strp",
+   "nodesAtRest": 21,
+   "nodesAnimating": 21,
+   "updates": 5,
+   "commitMs": 30,
+   "firstFrameMs": 85,
+   "fps": 57.2655690765927,
+   "worstFrameMs": 68,
+   "worstAnimationFrameMs": 32,
+   "droppedFrames": 5,
+   "layoutReads": 0,
+   "animationJsMs": 0,
+   "env": {
+    "refreshMs": 17,
+    "cpuMs": 1111,
+    "wasHidden": false,
+    "fitsViewport": true,
+    "reducedMotion": false,
+    "isolated": false,
+    "viewport": [
+     1010,
+     1647,
+     3
+    ]
+   },
+   "raw": [
+    {
+     "commitMs": 30,
+     "firstFrameMs": 83,
+     "fps": 57.2655690765927,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 33,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 28,
+     "firstFrameMs": 83,
+     "fps": 57.2655690765927,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 28,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 28,
+     "firstFrameMs": 85,
+     "fps": 57.2655690765927,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 32,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 30,
+     "firstFrameMs": 86,
+     "fps": 57.2655690765927,
+     "worstFrameMs": 69,
+     "worstAnimationFrameMs": 33,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 33,
+     "firstFrameMs": 89,
+     "fps": 57.22460658082976,
+     "worstFrameMs": 73,
+     "worstAnimationFrameMs": 32,
+     "droppedFrames": 5
+    }
+   ]
+  },
+  {
+   "id": "strp-old",
+   "nodesAtRest": 21,
+   "nodesAnimating": 21,
+   "updates": 5,
+   "commitMs": 31,
+   "firstFrameMs": 87,
+   "fps": 57.22460658082976,
+   "worstFrameMs": 70,
+   "worstAnimationFrameMs": 32,
+   "droppedFrames": 5,
+   "layoutReads": 0,
+   "animationJsMs": 0,
+   "env": {
+    "refreshMs": 17,
+    "cpuMs": 1134,
+    "wasHidden": false,
+    "fitsViewport": true,
+    "reducedMotion": false,
+    "isolated": false,
+    "viewport": [
+     1010,
+     1647,
+     3
+    ]
+   },
+   "raw": [
+    {
+     "commitMs": 33,
+     "firstFrameMs": 87,
+     "fps": 57.22460658082976,
+     "worstFrameMs": 71,
+     "worstAnimationFrameMs": 30,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 30,
+     "firstFrameMs": 86,
+     "fps": 57.22460658082976,
+     "worstFrameMs": 70,
+     "worstAnimationFrameMs": 30,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 32,
+     "firstFrameMs": 88,
+     "fps": 57.22460658082976,
+     "worstFrameMs": 73,
+     "worstAnimationFrameMs": 32,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 31,
+     "firstFrameMs": 87,
+     "fps": 57.22460658082976,
+     "worstFrameMs": 70,
+     "worstAnimationFrameMs": 32,
+     "droppedFrames": 5
+    },
+    {
+     "commitMs": 30,
+     "firstFrameMs": 86,
+     "fps": 57.22460658082976,
+     "worstFrameMs": 70,
+     "worstAnimationFrameMs": 32,
+     "droppedFrames": 5
+    }
+   ]
+  },
+  {
+   "id": "strp-forced",
+   "nodesAtRest": 21,
+   "nodesAnimating": 21,
+   "updates": 5,
+   "commitMs": 39,
+   "firstFrameMs": 98,
+   "fps": 50.78683834048641,
+   "worstFrameMs": 81,
+   "worstAnimationFrameMs": 23,
+   "droppedFrames": 4,
+   "layoutReads": 0,
+   "animationJsMs": 0,
+   "env": {
+    "refreshMs": 17,
+    "cpuMs": 1162,
+    "wasHidden": false,
+    "fitsViewport": true,
+    "reducedMotion": false,
+    "isolated": false,
+    "viewport": [
+     1010,
+     1647,
+     3
+    ]
+   },
+   "raw": [
+    {
+     "commitMs": 36,
+     "firstFrameMs": 88,
+     "fps": 52.21745350500715,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 39,
+     "firstFrameMs": 96,
+     "fps": 50.78683834048641,
+     "worstFrameMs": 80,
+     "worstAnimationFrameMs": 24,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 39,
+     "firstFrameMs": 98,
+     "fps": 49.35622317596567,
+     "worstFrameMs": 81,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 39,
+     "firstFrameMs": 98,
+     "fps": 50.78683834048641,
+     "worstFrameMs": 81,
+     "worstAnimationFrameMs": 22,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 43,
+     "firstFrameMs": 102,
+     "fps": 50.17667844522968,
+     "worstFrameMs": 84,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 4
+    }
+   ]
+  },
+  {
+   "id": "strp-rolling",
+   "nodesAtRest": 21,
+   "nodesAnimating": 21,
+   "updates": 5,
+   "commitMs": 32,
+   "firstFrameMs": 80,
+   "fps": 58.65314989138306,
+   "worstFrameMs": 67,
+   "worstAnimationFrameMs": 19,
+   "droppedFrames": 3,
+   "layoutReads": 0,
+   "animationJsMs": 0,
+   "env": {
+    "refreshMs": 17,
+    "cpuMs": 1211,
+    "wasHidden": false,
+    "fitsViewport": true,
+    "reducedMotion": false,
+    "isolated": false,
+    "viewport": [
+     1010,
+     1647,
+     3
+    ]
+   },
+   "raw": [
+    {
+     "commitMs": 32,
+     "firstFrameMs": 78,
+     "fps": 58.65314989138306,
+     "worstFrameMs": 67,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 32,
+     "firstFrameMs": 80,
+     "fps": 58.65314989138306,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 32,
+     "firstFrameMs": 81,
+     "fps": 58.65314989138306,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 31,
+     "firstFrameMs": 83,
+     "fps": 57.98138869005011,
+     "worstFrameMs": 67,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 23,
+     "firstFrameMs": 66,
+     "fps": 58.61070911722142,
+     "worstFrameMs": 56,
+     "worstAnimationFrameMs": 20,
+     "droppedFrames": 2
+    }
+   ]
+  },
+  {
+   "id": "strp-old-rolling",
+   "nodesAtRest": 21,
+   "nodesAnimating": 21,
+   "updates": 5,
+   "commitMs": 32,
+   "firstFrameMs": 81,
+   "fps": 57.93991416309013,
+   "worstFrameMs": 69,
+   "worstAnimationFrameMs": 19,
+   "droppedFrames": 3,
+   "layoutReads": 0,
+   "animationJsMs": 0,
+   "env": {
+    "refreshMs": 17,
+    "cpuMs": 1205,
+    "wasHidden": false,
+    "fitsViewport": true,
+    "reducedMotion": false,
+    "isolated": false,
+    "viewport": [
+     1010,
+     1647,
+     3
+    ]
+   },
+   "raw": [
+    {
+     "commitMs": 34,
+     "firstFrameMs": 81,
+     "fps": 57.92903692976104,
+     "worstFrameMs": 69,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 32,
+     "firstFrameMs": 79,
+     "fps": 58.65314989138306,
+     "worstFrameMs": 67,
+     "worstAnimationFrameMs": 20,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 32,
+     "firstFrameMs": 82,
+     "fps": 57.93991416309013,
+     "worstFrameMs": 69,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 32,
+     "firstFrameMs": 80,
+     "fps": 58.65314989138306,
+     "worstFrameMs": 68,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    },
+    {
+     "commitMs": 33,
+     "firstFrameMs": 81,
+     "fps": 57.92903692976104,
+     "worstFrameMs": 69,
+     "worstAnimationFrameMs": 19,
+     "droppedFrames": 3
+    }
+   ]
+  },
+  {
+   "id": "strp-forced-rolling",
+   "nodesAtRest": 21,
+   "nodesAnimating": 21,
+   "updates": 5,
+   "commitMs": 40,
+   "firstFrameMs": 99,
+   "fps": 49.504950495049506,
+   "worstFrameMs": 81,
+   "worstAnimationFrameMs": 23,
+   "droppedFrames": 4,
+   "layoutReads": 0,
+   "animationJsMs": 0,
+   "env": {
+    "refreshMs": 17,
+    "cpuMs": 1188,
+    "wasHidden": false,
+    "fitsViewport": true,
+    "reducedMotion": false,
+    "isolated": false,
+    "viewport": [
+     1010,
+     1647,
+     3
+    ]
+   },
+   "raw": [
+    {
+     "commitMs": 40,
+     "firstFrameMs": 98,
+     "fps": 50.78683834048641,
+     "worstFrameMs": 80,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 41,
+     "firstFrameMs": 99,
+     "fps": 49.46996466431096,
+     "worstFrameMs": 84,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 40,
+     "firstFrameMs": 99,
+     "fps": 48.7977369165488,
+     "worstFrameMs": 81,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 40,
+     "firstFrameMs": 99,
+     "fps": 49.504950495049506,
+     "worstFrameMs": 81,
+     "worstAnimationFrameMs": 24,
+     "droppedFrames": 4
+    },
+    {
+     "commitMs": 42,
+     "firstFrameMs": 102,
+     "fps": 49.504950495049506,
+     "worstFrameMs": 83,
+     "worstAnimationFrameMs": 23,
+     "droppedFrames": 4
+    }
+   ]
+  }
+ ]
+}

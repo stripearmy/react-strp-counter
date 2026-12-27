@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Animated React counters: benchmark</title>
+    <style>
+        body { font: 16px/1.5 system-ui, sans-serif; max-width: 1080px; margin: 32px auto; padding: 0 16px; color: #111; background: #fff; }
+        table { border-collapse: collapse; font-size: 14px; width: 100%; font-variant-numeric: tabular-nums; }
+        th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid #ddd; }
+        th:first-child, td:first-child { text-align: left; }
+        button { font: inherit; padding: 6px 14px; }
+        .warn { color: #a33; }
+    </style>
+</head>
+<body>
+<h1>Animated React counters: benchmark</h1>
+<p>Each library gets the same seeded 9-digit values. Keep this window in front and don't resize it; a full run takes about 2 minutes.</p>
+<p><label>Counters on screen <select id="n"><option>10</option><option selected>100</option></select></label>
+    <button id="go">Run benchmark</button></p>
+<div id="out"></div>
+<h2>Watch one library</h2>
+<ul id="demos"></ul>
+<script type="module" src="index.js"></script>
+</body>
+</html>
