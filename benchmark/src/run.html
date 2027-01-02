@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=1010"/>
+    <title>Counter benchmark: running</title>
+    <style>
+        body { margin: 8px; background: #fff; color: #111; font: 20px/1.25 Menlo, Consolas, monospace; --strp_fontfamily: Menlo, Consolas; }
+        #status { font: 13px system-ui, sans-serif; margin-bottom: 6px; }
+        #grid { display: grid; grid-template-columns: repeat(7, 142px); grid-auto-rows: 27px; }
+        .cell { overflow: hidden; white-space: nowrap; }
+    </style>
+    <script src="probe.js"></script>
+</head>
+<body>
+<div id="status"></div>
+<div id="grid"></div>
+<script>
+    const lib = new URLSearchParams(location.search).get('lib');
+    if (/^[a-z-]+$/.test(lib)) {
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = `libs/${lib}.css`;
+        const js = document.createElement('script');
+        js.src = `libs/${lib}.js`;
+        css.onload = css.onerror = () => document.body.append(js);
+        document.head.append(css);
+    }
+</script>
+</body>
+</html>

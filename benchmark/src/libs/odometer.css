@@ -1,0 +1,2 @@
+/* The theme hard-codes 2s; match the duration used for every other library. */
+.odometer .odometer-ribbon-inner { transition-duration: 1.3s !important; }
